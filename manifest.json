@@ -1,12 +1,12 @@
 {
   "name": "AXIO Freight Quote",
   "short_name": "AXIO Freight",
-  "description": "Instant freight rate calculator for Townsend Delivery and J&J Van Lines",
+  "description": "Instant freight rate calculator for Townsend Delivery and J&J Delivery",
   "start_url": "/",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#0d1320",
-  "theme_color": "#0d1320",
+  "background_color": "#0F1B2D",
+  "theme_color": "#0F1B2D",
   "icons": [
     {
       "src": "icon-192.png",
