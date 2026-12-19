@@ -1,5 +1,5 @@
-const CACHE = 'axio-freight-v20';
-const ASSETS = ['/', '/index.html', '/icon-192.png', '/icon-512.png', '/manifest.json'];
+const CACHE = 'axio-freight-v21';
+const ASSETS = ['/', '/index.html', '/icon-192.png', '/icon-512.png', '/manifest.json', '/zip-county.json'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)));
