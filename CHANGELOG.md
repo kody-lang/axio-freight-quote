@@ -5,6 +5,28 @@ Quote Log Sheet: https://docs.google.com/spreadsheets/d/1TSOmdPxJaK6-GZ4uqLJcht0
 
 ---
 
+## 2026-12-19 — Quote by ZIP, website ZIP check, holiday snow & icicles
+
+Service worker cache **v20 → v23**.
+
+**Quote by ZIP (v21–v22)**
+- New **"or quote by ZIP"** box under the address box. Runs as soon as 5 digits are typed (or Go / Enter).
+- Data: `zip-county.json` (US Census 2020 ZIP→county; county slivers under 5% of a ZIP dropped; all counties in NC/SC/GA/TN/FL/VA, so zone edits need no rebuild). Rebuild scripts in `tools/zip/`.
+- ZIP in one zone → applies carrier/zone/county automatically. ZIP spanning zones (118 of 4,160) → "Which county is the delivery in?" with **county names only** (Kody: no carrier/price on the buttons).
+- Outside the area → clear message; partly-outside ZIPs get a note. Copy Quote shows "ZIP: 27526 (Wake County)" when no address was used; Clear All clears it.
+- `?zip=12345` in the link pre-fills and runs the ZIP box (used by the website).
+- Fixed: address-box pin icon had drifted out of the box.
+
+**Website (jjvanlines.com/service-area)**
+- "Check your ZIP" box (no prices) → yes/no + "Get a delivery quote →" link to the calculator with the ZIP filled in.
+- ⚠️ Its ZIP list is a copy (`wp-content/uploads/jj/jj-zips.js`) — rebuild with `~/jjvanlines-golive/zip-check-2026-12-19/build-site-zips.js` if zones change.
+
+**Holiday decor (v23)**
+- Light falling snow (snowflake shapes + small flakes) and realistic translucent icicles with drips hanging off every card.
+- Automatic: on **Dec 1 – Jan 6** only, every year. Taps pass through. Snow/drips skipped for Reduce Motion.
+
+---
+
 ## 2026-06-27 — Counties added: Surry, Stokes, Scotland → J&J NC Zone 1
 
 Service worker cache **v13 → v15** (v14 = counties; v15 = zone relabel below).
