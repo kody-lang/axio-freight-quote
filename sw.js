@@ -1,4 +1,4 @@
-const CACHE = 'axio-freight-v22';
+const CACHE = 'axio-freight-v23';
 const ASSETS = ['/', '/index.html', '/icon-192.png', '/icon-512.png', '/manifest.json', '/zip-county.json'];
 
 self.addEventListener('install', e => {
