@@ -5,6 +5,18 @@ Quote Log Sheet: https://docs.google.com/spreadsheets/d/1TSOmdPxJaK6-GZ4uqLJcht0
 
 ---
 
+## 2026-12-29 — New Year's look (Dec 29 – Jan 1)
+
+Service worker cache **v23 → v24**.
+
+- Midnight-sky background with fireworks behind the cards, gold **"Happy New Year! 2027"** banner, light confetti over the page (taps pass through).
+- Snow and icicles are hidden while it runs (Kody: no icicles on the cards).
+- **One time only:** Dec 29 2026 00:00 → end of Fri Jan 1 2027 (device time). Dates are in `window._NY` right after `<body>`. Ends by itself, even on a page left open; snow + icicles then return through Jan 6.
+- Reduce Motion: still fireworks, no confetti.
+- Fixed: on phones the cards ran into the right edge of the screen; margins are now even (permanent).
+
+---
+
 ## 2026-12-19 — Quote by ZIP, website ZIP check, holiday snow & icicles
 
 Service worker cache **v20 → v23**.
