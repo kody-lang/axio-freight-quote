@@ -5,6 +5,16 @@ Quote Log Sheet: https://docs.google.com/spreadsheets/d/1TSOmdPxJaK6-GZ4uqLJcht0
 
 ---
 
+## 2026-12-29 (later) — Navy background for good, "Built by" strip removed
+
+Service worker cache **v24 → v25**.
+
+- **Navy is now the everyday background** (Kody: matches the logos). New Year's only adds stars, fireworks, banner and confetti on top; when it ends Friday Jan 1 at midnight the plain navy stays.
+- **No snow or icicles** after New Year's (replaces "return through Jan 6" below). They are set to come back on their own **Dec 1 2027 – Jan 6**, every year.
+- Removed the "Built by Kody Townsend · J&J Delivery, for you" strip under the header.
+
+---
+
 ## 2026-12-29 — New Year's look (Dec 29 – Jan 1)
 
 Service worker cache **v23 → v24**.
