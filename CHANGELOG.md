@@ -5,6 +5,13 @@ Quote Log Sheet: https://docs.google.com/spreadsheets/d/1TSOmdPxJaK6-GZ4uqLJcht0
 
 ---
 
+## NOT LIVE YET — Policy panel matches Kody's rules of 2026-12-30
+
+Service worker cache **v27 → v28**. No rate changes. J&J fuel stays 20% (the 25% on the December 2 rate sheet isn't rolled out yet, per Kody).
+
+- **J&J:** payment due when the delivery is finished (was: before unloading). Storage $40 after 60 days (was: no charge). 1-2 hour window (was: 3-4). Added: 35% cancellation fee, half-price redelivery, full charge when a delivery is refused or won't fit.
+- **Both:** check, cash, money order, Zelle, Venmo, Cash App and credit card (approved ahead of time). Townsend's panel also shows the refused or won't-fit rule.
+
 ## 2026-12-30 (later) — Furniture counts, Clear keeps the location, darker small text
 
 Service worker cache **v26 → v27**. No rate changes.
