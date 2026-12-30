@@ -5,6 +5,15 @@ Quote Log Sheet: https://docs.google.com/spreadsheets/d/1TSOmdPxJaK6-GZ4uqLJcht0
 
 ---
 
+## 2026-12-30 (later) — Furniture counts, Clear keeps the location, darker small text
+
+Service worker cache **v26 → v27**. No rate changes.
+
+- **Counts:** tapping a furniture item again adds another (2 × 75lb); the minus takes one off. Before, a second tap removed the item, so two chairs quoted too low.
+- **Clear** beside Total Weight (and by the furniture list) clears only the weight. It used to erase the delivery location too, while the ZIP box still said "Applied". **Clear All** still clears everything.
+- **Darker small text:** furniture weights, the lines under the step headings, the furniture Clear link and "Live Rates".
+- On hold, not in this version: branch `feat/combine-orders` (lower total for separate orders to one address). It also says v27, so give it a new number if it is ever used.
+
 ## 2026-12-30 — Old price no longer stays on screen, furniture weights add up, SC counties named
 
 Service worker cache **v25 → v26**. No rate changes.
