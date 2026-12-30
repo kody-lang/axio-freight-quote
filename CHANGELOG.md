@@ -5,6 +5,15 @@ Quote Log Sheet: https://docs.google.com/spreadsheets/d/1TSOmdPxJaK6-GZ4uqLJcht0
 
 ---
 
+## 2026-12-30 — Old price no longer stays on screen, furniture weights add up, SC counties named
+
+Service worker cache **v25 → v26**. No rate changes.
+
+- **Old price cleared:** typing or looking up a new address or ZIP removes the previous location and price right away, so Copy Quote can't copy a price for the wrong place. The weight stays. A good ZIP still applies on its own; an address still needs "Apply to Calculator".
+- **Furniture weights:** picked items now add to the typed weight (600 + Chair = 675) and come off again when unpicked. Unpicking the only item empties the box. Typing a new weight unpicks the furniture.
+- **Townsend SC Zone** lists Cherokee, Lancaster and York by name instead of "All SC counties" (J&J covers the rest). The NC one now reads "Cherokee, NC".
+- Copy Quote leaves out the ZIP when a different zone was picked by hand afterwards.
+
 ## 2026-12-29 (later) — Navy background for good, "Built by" strip removed
 
 Service worker cache **v24 → v25**.
