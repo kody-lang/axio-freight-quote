@@ -5,7 +5,7 @@ Quote Log Sheet: https://docs.google.com/spreadsheets/d/1TSOmdPxJaK6-GZ4uqLJcht0
 
 ---
 
-## NOT LIVE YET — Policy panel matches Kody's rules of 2026-12-30
+## 2026-12-30 (evening) — Policy panel matches Kody's rules
 
 Service worker cache **v27 → v28**. No rate changes. J&J fuel stays 20% (the 25% on the December 2 rate sheet isn't rolled out yet, per Kody).
 
